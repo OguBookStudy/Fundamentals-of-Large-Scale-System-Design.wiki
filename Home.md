@@ -3,7 +3,7 @@
 ## 📚 스터디 소개
 책 **가상 면접 사례로 배우는 대규모 시스템 설계 기초**를 함께 읽으며, 실제 면접에서 활용할 수 있는 시스템 설계 지식을 심화하고 토론하는 북스터디입니다! 💻📖
 
-![가상면접사례로배우는대규모시스템설계기초](https://github.com/user-attachments/assets/091f2d21-21e0-4bdb-bd45-068ec4ace72d)
+<img src="https://github.com/user-attachments/assets/091f2d21-21e0-4bdb-bd45-068ec4ace72d" alt="가상 면접 사례로 배우는 대규모 시스템 설계 기초" width="50%" />
 
 
 ## 📌 진행 방식
