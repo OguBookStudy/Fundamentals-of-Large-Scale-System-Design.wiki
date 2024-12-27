@@ -3,3 +3,5 @@
 
 ## 📚 : 2. Chapters
 - [Chapter 01 | 사용자 수에 따른 규모 확장성](https://github.com/OguSoftwareInterviewBookStudy/Fundamentals-of-Large-Scale-System-Design/wiki/1%EC%9E%A5-%7C-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%88%98%EC%97%90-%EB%94%B0%EB%A5%B8-%EA%B7%9C%EB%AA%A8-%ED%99%95%EC%9E%A5%EC%84%B1)
+- [Chapter 05 | 사용자 수에 따른 규모 확장성](https://github.com/OguSoftwareInterviewBookStudy/Fundamentals-of-Large-Scale-System-Design/wiki/%F0%9F%92%A1-5%EC%9E%A5-%7C-%EC%95%88%EC%A0%95-%ED%95%B4%EC%8B%9C)
+- [Chapter 06 | 사용자 수에 따른 규모 확장성](https://github.com/OguSoftwareInterviewBookStudy/Fundamentals-of-Large-Scale-System-Design/wiki/%F0%9F%92%A16%EC%9E%A5-%7C-%ED%82%A4%E2%80%90%EA%B0%92-%EC%A0%80%EC%9E%A5%EC%86%8C-%EC%84%A4%EA%B3%84)
