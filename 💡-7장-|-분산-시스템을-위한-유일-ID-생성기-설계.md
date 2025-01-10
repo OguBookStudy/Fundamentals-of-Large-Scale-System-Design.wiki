@@ -105,7 +105,7 @@ twitter의 snowflake는 사인 비트, 타임스탬프, 데이터센터 id, 서�
 ### 🐤민아
 스노프플레이크는  트위터가 분산 환경에서 고유한 ID를 생성하기 위해 설계한 64비트 기반의 알고리즘입니다.
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/a1b66f85-a0eb-4149-b91f-458ea42172a3/acebfec8-bc54-4543-87d5-6953b4e58c40/image.png)
+![image](https://github.com/user-attachments/assets/f35192a1-21b1-4e8d-815a-2879914a1ef6)
 
 **ID 구조 (64비트)**
 **장점**
